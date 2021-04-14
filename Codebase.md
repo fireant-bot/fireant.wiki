@@ -15,6 +15,10 @@ Lists dependencies and can modify dependencies in `ivy.xml` files.
 Dockerfile for running Fireant in a container.
 The container is a Debian image with the dependencies needed to run Fireant and build Apache Nutch.
 
+# Jenkinsfile
+
+Jenkinsfile contains code for a declarative pipeline for continuous integration and development.
+
 # requirements.txt
 
 File containing python dependencies; mainly, dependencies for interacting with GitHub's API.

@@ -1,4 +1,4 @@
-The pipeline accesses the Jenkinsfile in the main branch to implement CI/CD. It runs every 24 hours and every time a new commit is pushed to the Github repository. Commits are detected using a webhook on the Github repository.
+The pipeline accesses the **Jenkinsfile** in the main branch to implement CI/CD. It runs every 24 hours and every time a new commit is pushed to the Github repository. Commits are detected using a webhook on the Github repository.
 
 ***
 

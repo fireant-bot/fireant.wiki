@@ -1,5 +1,7 @@
 The pipeline implements CI/CD by running every 24 and every time a new commit is pushed to the Github repository using a webhook.
 
+***
+
 ### The Jenkins pipeline contains 3 stages:
 
 ## Checkout
